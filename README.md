@@ -1,1 +1,0 @@
-# jotech-software-platform
